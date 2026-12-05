@@ -18,7 +18,7 @@ My journey started in industrial precision (MEMS technology) and technical desig
 *   **🚀 Enterprise AI:** Focus on data privacy (GDPR/PII), cost optimization, and business value.
 
 **Latest News:** 
-I've been pre-selected for the **Saranen Future Skills Academy** recruitment training program. I am currently looking for an innovative company to partner with for this program to build next-level AI solutions.
+I am currently working as an **Agentic AI Trainee** at **Trail Openers** in Helsinki, building full-stack and agentic AI solutions in production.
 
 ---
 
@@ -54,8 +54,7 @@ I've been pre-selected for the **Saranen Future Skills Academy** recruitment tra
 ## 5. My Education
 
 **Saranen Future Skills Academy (2026)**
-*   Recruitment training program focused on Software and AI engineering.
-*   Currently seeking partner company placement.
+*   Recruitment training program focused on Software and AI engineering (partnered with Trail Openers).
 
 **Taitotalo Helsinki (2023-2024)**
 *   **Systems Development (C#)**: Foundation in professional software engineering and team-based workflows.

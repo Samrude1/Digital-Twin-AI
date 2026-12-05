@@ -41,8 +41,8 @@ These are the projects I am currently showcasing.
 - **What**: 10 published games showcasing mechanics, C# systems, and AI.
 - **Link**: https://sr3design.itch.io/
 
-## CAREER STATUS: SARANEN FUTURE SKILLS ACADEMY
-- **Pre-selection**: Passed!
-- **Current Task**: Finding a partner company for recruitment training.
-- **Target Roles**: AI Engineer, AI Developer, Technical Architect.
-- **Message**: I am ready to bring production-grade AI expertise to your team.
+## CURRENT ROLE: TRAIL OPENERS
+- **Role**: Agentic AI Trainee at Trail Openers (https://trailopeners.com).
+- **Focus**: Building full-stack applications, backend integrations, and production agentic AI systems.
+- **Background**: Entered this role following Saranen Future Skills Academy pre-selection.
+- **Message**: Always happy to connect, exchange ideas, and talk about intelligent systems.

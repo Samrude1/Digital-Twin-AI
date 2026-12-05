@@ -10,10 +10,10 @@ With deep expertise in multi-agent frameworks (LangGraph, CrewAI, OpenAI Agents)
 
 ---
 
-### **Current Status (May 2026)**
-*   **Saranen Future Skills Academy:** I have successfully passed the pre-selection for the recruitment training program.
-*   **Goal:** I am currently seeking a partner company for this program—specifically firms looking for a high-output AI Engineer to build next-generation agentic solutions.
-*   **Availability:** Ready to start immediately in roles focusing on Agentic AI, AI Integration, or Technical Architecture in Finland.
+### **Current Role & Status**
+*   **Current Role:** Agentic AI Trainee at **Trail Openers** ([trailopeners.com](https://trailopeners.com)).
+*   **Focus:** Building production full-stack applications and agentic AI systems in Helsinki.
+*   **Availability:** Currently employed at Trail Openers; always happy to connect, exchange ideas, and talk about intelligent systems.
 
 ---
 
